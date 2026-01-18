@@ -1,0 +1,2 @@
+{"device_id": "esp32-horta-01", "ts": 1737130000, "seq": 1, "data": {"temp": 28.1, "hum": 54, "ldr_raw": 3386}, "meta": null}
+{"device_id": "string", "ts": 0, "seq": 0, "data": {}, "meta": {}}
